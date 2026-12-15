@@ -514,6 +514,8 @@ body.hovering .cursor-ring{
     <div class="ht-center">
       <a href="#work">work</a>
       <a href="#about">about</a>
+      <a href="#skills">skills</a>
+      <a href="#pricing">services</a>
       <a href="#contact">contact</a>
     </div>
     <div class="ht-right">
@@ -1043,6 +1045,7 @@ body.hovering .cursor-ring{
         <div class="term-cmd" data-cmd="projects"><span class="cmd-k">projects</span><span class="cmd-d">see work</span></div>
         <div class="term-cmd" data-cmd="about"><span class="cmd-k">about</span><span class="cmd-d">the story</span></div>
         <div class="term-cmd" data-cmd="skills"><span class="cmd-k">skills</span><span class="cmd-d">the stack</span></div>
+        <div class="term-cmd" data-cmd="services"><span class="cmd-k">services</span><span class="cmd-d">what I build</span></div>
         <div class="term-cmd" data-cmd="contact"><span class="cmd-k">contact</span><span class="cmd-d">reach out</span></div>
         <div class="term-cmd" data-cmd="clear"><span class="cmd-k">clear</span><span class="cmd-d">wipe screen</span></div>
       </div>
@@ -1071,13 +1074,13 @@ body.hovering .cursor-ring{
           <span class="pm-status"><span class="led"></span>live · clinic + lab</span>
         </div>
         <h3>elvicare <em>clinic system</em></h3>
-        <p>Complete clinic & diagnostic lab management platform. <strong>Patient registration, test ordering, lab results, payment tracking (M-Pesa, Cash, Card, Insurance), role-based access control, PDF lab reports & receipts, and automated Alembic migrations.</strong> Public marketing site is live; the admin panel is private. Deployed on Render with Neon PostgreSQL.</p>
+        <p>Complete clinic & diagnostic lab platform — <strong>private admin system (FastAPI + PostgreSQL + Docker) for patient registration, test ordering, lab results, payments (M-Pesa, Cash, Card, Insurance), PDF reports &amp; receipts.</strong> Plus a public marketing website (static HTML/CSS, SEO-ready) at the same address. Both deployed on Render.</p>
         <div class="project-foot">
           <div class="pf-stack">
             <span class="pf-tag">fastapi</span>
             <span class="pf-tag">postgres</span>
-            <span class="pf-tag">alembic</span>
             <span class="pf-tag">docker</span>
+            <span class="pf-tag">static site</span>
           </div>
           <a class="pf-link" href="https://elvicare-website.onrender.com/" target="_blank" rel="noopener">live →</a>
         </div>
@@ -1164,6 +1167,367 @@ body.hovering .cursor-ring{
     </div>
   </div>
 </section>
+
+
+<!-- SKILLS — reveals on `skills` -->
+<section class="reveal-section" id="skills" data-reveal="skills">
+  <div class="skills-inner">
+    <div class="section-head">
+      <div class="sh-left">
+        <span class="section-kicker">03.5 · the stack</span>
+        <h2 class="section-title">Tools I <em>actually use.</em></h2>
+      </div>
+      <span class="section-count">no résumé fluff</span>
+    </div>
+
+    <p class="skills-lead">
+      These are the tools I reach for when a real problem lands. <strong>No framework of the week, no dependency I can't read in an afternoon.</strong>
+    </p>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h4>Languages</h4>
+        <ul>
+          <li>Python 3.12</li>
+          <li>JavaScript (ES2024)</li>
+          <li>Java</li>
+          <li>SQL</li>
+          <li>HTML &amp; CSS</li>
+          <li>Bash</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h4>Backend &amp; APIs</h4>
+        <ul>
+          <li>FastAPI 0.115</li>
+          <li>Node.js</li>
+          <li>SQLAlchemy 2.0</li>
+          <li>Pydantic v2</li>
+          <li>Alembic migrations</li>
+          <li>JWT auth &amp; RBAC</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h4>Data</h4>
+        <ul>
+          <li>PostgreSQL 16</li>
+          <li>Redis 7</li>
+          <li>SQLite (offline-first)</li>
+          <li>IndexedDB (browser)</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h4>Frontend</h4>
+        <ul>
+          <li>Vanilla JS (no build step)</li>
+          <li>Vue.js</li>
+          <li>Tailwind CSS</li>
+          <li>Chart.js</li>
+          <li>PWA / Service Workers</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h4>Deploy &amp; infra</h4>
+        <ul>
+          <li>Docker 24</li>
+          <li>Render (web + static)</li>
+          <li>Cloudflare Pages</li>
+          <li>Netlify</li>
+          <li>GitHub Actions (basic)</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h4>Integrations</h4>
+        <ul>
+          <li>M-Pesa Daraja API</li>
+          <li>Stripe v2</li>
+          <li>WhatsApp (wa.me + link)</li>
+          <li>SMS gateways</li>
+          <li>Thermal printers (ESC/POS)</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h4>Offline / AI tooling</h4>
+        <ul>
+          <li>Whisper STT (local)</li>
+          <li>Piper TTS (local)</li>
+          <li>Argos Translate</li>
+          <li>Silence detection</li>
+          <li>Local speech pipelines</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h4>Desktop</h4>
+        <ul>
+          <li>PySide6</li>
+          <li>Qt layouts</li>
+          <li>Packaging with PyInstaller</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- SERVICES — expandable catalog, reveals on `services` -->
+<section class="reveal-section" id="pricing" data-reveal="services">
+  <div class="pricing-inner">
+    <div class="section-head">
+      <div class="sh-left">
+        <span class="section-kicker">04 · what I build</span>
+        <h2 class="section-title">Systems &amp; <em>services.</em></h2>
+      </div>
+      <span class="section-count">click to expand</span>
+    </div>
+
+    <p class="pricing-lead">
+      I build focused systems for Kenyan businesses — <strong>no enterprise bloat, no six-month contracts.</strong> Expand any service to see what's inside. Starting prices are a guide; every project gets a fixed quote after we talk.
+    </p>
+
+    <div class="services-accordion" id="services-accordion">
+
+      <details class="service-item">
+        <summary>
+          <div class="si-head">
+            <span class="si-tag">clinic / lab</span>
+            <span class="si-price">from KES 85,000</span>
+          </div>
+          <h3>Clinic &amp; Lab Management System</h3>
+          <p class="si-summary">Patient registration, test ordering, lab results, payments, PDF reports, and a public marketing site.</p>
+          <span class="si-toggle">+</span>
+        </summary>
+        <div class="si-body">
+          <div class="si-grid">
+            <div>
+              <h4>What's included</h4>
+              <ul>
+                <li>Patient registration &amp; history</li>
+                <li>Test ordering &amp; lab workflow</li>
+                <li>Lab results entry + PDF lab reports</li>
+                <li>Receipts &amp; invoice tracking</li>
+                <li>M-Pesa, Cash, Card, Insurance payments</li>
+                <li>Role-based access (admin, reception, lab tech)</li>
+                <li>Public marketing website (this is Elvicare)</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Good for</h4>
+              <p>Diagnostic labs, clinics, health centres that need to move from paper/folders to a real system without hiring an IT team.</p>
+              <h4>Typical timeline</h4>
+              <p>3–5 weeks depending on scope.</p>
+              <h4>Live example</h4>
+              <p>Elvicare Diagnostic Lab — <a href="https://elvicare-website.onrender.com/" target="_blank">see the public site →</a></p>
+            </div>
+          </div>
+          <a href="https://wa.me/254719750245?text=Hi%20Elijah,%20I%27m%20interested%20in%20a%20clinic%20%2F%20lab%20system." target="_blank" class="si-cta">Discuss this on WhatsApp →</a>
+        </div>
+      </details>
+
+      <details class="service-item">
+        <summary>
+          <div class="si-head">
+            <span class="si-tag">retail</span>
+            <span class="si-price">from KES 55,000</span>
+          </div>
+          <h3>Offline-First Point of Sale</h3>
+          <p class="si-summary">Sells without internet. Thermal printer, credit tabs, hold carts, daily backups, licensing.</p>
+          <span class="si-toggle">+</span>
+        </summary>
+        <div class="si-body">
+          <div class="si-grid">
+            <div>
+              <h4>What's included</h4>
+              <ul>
+                <li>Works fully offline, syncs when online</li>
+                <li>Thermal receipt printer integration</li>
+                <li>Customer credit tabs &amp; payment tracking</li>
+                <li>Hold / retrieve carts mid-sale</li>
+                <li>Automatic daily backups</li>
+                <li>Hardware-bound license (runs on cheap tablets)</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Good for</h4>
+              <p>Shops, pharmacies, kiosks, hardware stores — anywhere internet drops and sales can't stop.</p>
+              <h4>Typical timeline</h4>
+              <p>2–4 weeks.</p>
+              <h4>Live example</h4>
+              <p>SokoPulse — <a href="https://sokopulse.pages.dev/" target="_blank">see it →</a></p>
+            </div>
+          </div>
+          <a href="https://wa.me/254719750245?text=Hi%20Elijah,%20I%27m%20interested%20in%20an%20offline-first%20POS." target="_blank" class="si-cta">Discuss this on WhatsApp →</a>
+        </div>
+      </details>
+
+      <details class="service-item">
+        <summary>
+          <div class="si-head">
+            <span class="si-tag">community</span>
+            <span class="si-price">from KES 45,000</span>
+          </div>
+          <h3>Village / SACCO / Member System</h3>
+          <p class="si-summary">Member tracking, contributions, SMS elections, announcements, live meeting minutes.</p>
+          <span class="si-toggle">+</span>
+        </summary>
+        <div class="si-body">
+          <div class="si-grid">
+            <div>
+              <h4>What's included</h4>
+              <ul>
+                <li>Member registry &amp; profiles</li>
+                <li>Contributions &amp; payment history</li>
+                <li>SMS-based voting/elections</li>
+                <li>Announcements to members</li>
+                <li>Live meeting minutes</li>
+                <li>Simple reporting for AGMs</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Good for</h4>
+              <p>Village organizations, SACCOs, welfare groups, chamas — real governance, not spreadsheets.</p>
+              <h4>Typical timeline</h4>
+              <p>2–4 weeks.</p>
+              <h4>Live example</h4>
+              <p>Mtaalink — <a href="https://www.mtaalink.org/" target="_blank">see it →</a></p>
+            </div>
+          </div>
+          <a href="https://wa.me/254719750245?text=Hi%20Elijah,%20I%27m%20interested%20in%20a%20village%20%2F%20SACCO%20system." target="_blank" class="si-cta">Discuss this on WhatsApp →</a>
+        </div>
+      </details>
+
+      <details class="service-item">
+        <summary>
+          <div class="si-head">
+            <span class="si-tag">education</span>
+            <span class="si-price">from KES 65,000</span>
+          </div>
+          <h3>School / Student Management</h3>
+          <p class="si-summary">Student records, fee tracking, results, parent comms. Built for low-connectivity schools.</p>
+          <span class="si-toggle">+</span>
+        </summary>
+        <div class="si-body">
+          <div class="si-grid">
+            <div>
+              <h4>What's included</h4>
+              <ul>
+                <li>Student registry &amp; classes</li>
+                <li>Fee structure &amp; payment tracking</li>
+                <li>Results / exam records</li>
+                <li>Parent notifications (SMS/WhatsApp)</li>
+                <li>Simple report cards</li>
+                <li>Offline-friendly for rural schools</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Good for</h4>
+              <p>Schools, colleges, training centres that still run on paper or Excel.</p>
+              <h4>Typical timeline</h4>
+              <p>3–5 weeks.</p>
+            </div>
+          </div>
+          <a href="https://wa.me/254719750245?text=Hi%20Elijah,%20I%27m%20interested%20in%20a%20school%20management%20system." target="_blank" class="si-cta">Discuss this on WhatsApp →</a>
+        </div>
+      </details>
+
+      <details class="service-item">
+        <summary>
+          <div class="si-head">
+            <span class="si-tag">booking</span>
+            <span class="si-price">from KES 35,000</span>
+          </div>
+          <h3>Booking &amp; Appointment System</h3>
+          <p class="si-summary">WhatsApp-first bookings, reminders, staff calendar, no-show tracking.</p>
+          <span class="si-toggle">+</span>
+        </summary>
+        <div class="si-body">
+          <div class="si-grid">
+            <div>
+              <h4>What's included</h4>
+              <ul>
+                <li>Customer booking via WhatsApp or web</li>
+                <li>Reminders (SMS/WhatsApp)</li>
+                <li>Staff calendar &amp; availability</li>
+                <li>No-show tracking &amp; rescheduling</li>
+                <li>Simple payments/deposits (M-Pesa)</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Good for</h4>
+              <p>Salons, barbers, clinics, consultants, service businesses.</p>
+              <h4>Typical timeline</h4>
+              <p>1–3 weeks.</p>
+            </div>
+          </div>
+          <a href="https://wa.me/254719750245?text=Hi%20Elijah,%20I%27m%20interested%20in%20a%20booking%20system." target="_blank" class="si-cta">Discuss this on WhatsApp →</a>
+        </div>
+      </details>
+
+      <details class="service-item">
+        <summary>
+          <div class="si-head">
+            <span class="si-tag">custom</span>
+            <span class="si-price">from KES 150,000</span>
+          </div>
+          <h3>Custom Multi-Tenant SaaS</h3>
+          <p class="si-summary">If your business doesn't fit the list — tell me the problem. I'll design around how you actually work.</p>
+          <span class="si-toggle">+</span>
+        </summary>
+        <div class="si-body">
+          <div class="si-grid">
+            <div>
+              <h4>What I've built before</h4>
+              <ul>
+                <li>Multi-tenant databases with row-level isolation</li>
+                <li>Role-based access &amp; team permissions</li>
+                <li>M-Pesa Daraja / Stripe integrations</li>
+                <li>Offline-first apps with sync</li>
+                <li>PDF reports, receipts, invoices</li>
+                <li>Automated backups &amp; migrations</li>
+              </ul>
+            </div>
+            <div>
+              <h4>How this works</h4>
+              <p>We talk through your workflow first. I write a scoped plan and a fixed price. No lock-in — you get the source code.</p>
+              <h4>Stack I use</h4>
+              <p>FastAPI, PostgreSQL, Docker, Render, Flutter/PWA, M-Pesa Daraja, Whisper/Piper for offline speech.</p>
+            </div>
+          </div>
+          <a href="https://wa.me/254719750245?text=Hi%20Elijah,%20I%20have%20a%20custom%20project%20idea." target="_blank" class="si-cta">Tell me about it on WhatsApp →</a>
+        </div>
+      </details>
+
+    </div>
+
+    <div class="pricing-notes">
+      <h4>What's included in every project</h4>
+      <ul class="pricing-includes">
+        <li><span>✓</span> Full source code, yours to keep</li>
+        <li><span>✓</span> Deployment to your server or Render (free tier available)</li>
+        <li><span>✓</span> Training session for your staff</li>
+        <li><span>✓</span> 30 days of bug fixes post-launch</li>
+        <li><span>✓</span> Optional monthly maintenance from KES 5,000/mo</li>
+      </ul>
+    </div>
+
+    <div class="pricing-cta">
+      <div class="pricing-cta-text">
+        <h4>Don't see your system?</h4>
+        <p>That's normal — most real businesses need something slightly different. <strong>Tell me the problem and I'll tell you if I can build it.</strong></p>
+      </div>
+      <a href="https://wa.me/254719750245?text=Hi%20Elijah,%20I%20need%20something%20custom%20for%20my%20business." target="_blank" class="pricing-cta-btn">
+        Chat on WhatsApp <span>→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT — reveals on `contact` -->
 <section class="reveal-section" id="contact" data-reveal="contact">
   <div class="contact-inner">
@@ -1462,6 +1826,315 @@ body.hovering .cursor-ring{
 @media(max-width:768px){
   .footer-socials-row{gap:20px;font-size:10px;}
 }
+
+/* ═══ SERVICES ACCORDION ═══ */
+.pricing-inner{max-width:1280px;margin:0 auto;}
+.pricing-lead{
+  font-family:var(--serif);
+  font-size:clamp(1.2rem,2.2vw,1.7rem);
+  font-weight:300;
+  line-height:1.5;
+  color:var(--ink);
+  max-width:800px;
+  margin-bottom:48px;
+}
+.pricing-lead strong{font-weight:500;}
+
+.services-accordion{
+  display:flex;
+  flex-direction:column;
+  border-top:1px solid var(--border-strong);
+  margin-bottom:48px;
+}
+.service-item{
+  border-bottom:1px solid var(--border-strong);
+  background:var(--paper);
+  transition:background 0.2s;
+}
+.service-item[open]{
+  background:var(--paper-2);
+}
+.service-item summary{
+  list-style:none;
+  cursor:pointer;
+  padding:28px 24px;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  transition:background 0.2s;
+}
+.service-item summary::-webkit-details-marker{display:none;}
+.service-item summary:hover{background:var(--paper-2);}
+.si-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  margin-bottom:4px;
+  gap:16px;
+}
+.si-tag{color:var(--accent);}
+.si-price{color:var(--ink);font-weight:600;white-space:nowrap;}
+.service-item summary h3{
+  font-family:var(--serif);
+  font-size:26px;
+  font-weight:500;
+  color:var(--ink);
+  line-height:1.15;
+  letter-spacing:-0.01em;
+}
+.si-summary{
+  font-size:15px;
+  color:var(--text-soft);
+  line-height:1.6;
+  max-width:720px;
+}
+.si-toggle{
+  position:absolute;
+  right:24px;
+  top:24px;
+  width:32px;
+  height:32px;
+  border:1px solid var(--border-strong);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:var(--mono);
+  font-size:18px;
+  color:var(--ink);
+  transition:transform 0.3s, background 0.2s, color 0.2s;
+  line-height:1;
+}
+.service-item[open] .si-toggle{
+  transform:rotate(45deg);
+  background:var(--accent);
+  color:var(--paper);
+  border-color:var(--accent);
+}
+.si-body{
+  padding:0 24px 32px;
+  animation:siSlide 0.35s ease-out;
+}
+@keyframes siSlide{
+  from{opacity:0;transform:translateY(-6px);}
+  to{opacity:1;transform:translateY(0);}
+}
+.si-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  margin-bottom:24px;
+  padding-top:8px;
+}
+.si-body h4{
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:12px;
+  margin-top:20px;
+}
+.si-body h4:first-child{margin-top:0;}
+.si-body ul{
+  list-style:none;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.si-body ul li{
+  font-size:14px;
+  color:var(--text-soft);
+  line-height:1.5;
+  padding-left:18px;
+  position:relative;
+}
+.si-body ul li::before{
+  content:'—';
+  position:absolute;
+  left:0;
+  color:var(--accent);
+}
+.si-body p{
+  font-size:14px;
+  color:var(--text-soft);
+  line-height:1.65;
+}
+.si-body p a{
+  color:var(--accent);
+  border-bottom:1px solid var(--accent);
+}
+.si-body p a:hover{color:var(--accent-2);}
+.si-cta{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  color:var(--ink);
+  border-bottom:1px solid var(--ink);
+  padding-bottom:4px;
+  transition:color 0.2s, border-color 0.2s;
+}
+.si-cta:hover{color:var(--accent);border-color:var(--accent);}
+
+.pricing-notes{
+  background:var(--paper-2);
+  border:1px solid var(--border);
+  padding:32px 28px;
+  margin-bottom:48px;
+  border-radius:4px;
+}
+.pricing-notes h4{
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:20px;
+}
+.pricing-includes{
+  list-style:none;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.pricing-includes li{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+  color:var(--text-soft);
+}
+.pricing-includes li span{
+  color:var(--green-2);
+  font-weight:600;
+  flex-shrink:0;
+}
+.pricing-cta{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:32px;
+  background:var(--ink);
+  color:var(--paper);
+  padding:36px 32px;
+  border-radius:4px;
+  flex-wrap:wrap;
+}
+.pricing-cta-text h4{
+  font-family:var(--serif);
+  font-size:22px;
+  font-weight:500;
+  margin-bottom:8px;
+  color:var(--paper);
+}
+.pricing-cta-text p{
+  font-size:14px;
+  color:rgba(245,239,226,0.75);
+  line-height:1.6;
+}
+.pricing-cta-text strong{color:var(--paper);font-weight:500;}
+.pricing-cta-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  background:var(--accent);
+  color:var(--paper);
+  padding:14px 24px;
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  border-radius:4px;
+  transition:background 0.2s;
+  white-space:nowrap;
+  flex-shrink:0;
+}
+.pricing-cta-btn:hover{background:var(--accent-2);}
+
+@media(max-width:1024px){
+  .pricing-includes{grid-template-columns:1fr;}
+  .si-grid{grid-template-columns:1fr;gap:16px;}
+}
+@media(max-width:768px){
+  .pricing-lead{margin-bottom:32px;}
+  .service-item summary{padding:22px 18px;}
+  .service-item summary h3{font-size:21px;padding-right:48px;}
+  .si-toggle{right:16px;top:20px;width:28px;height:28px;font-size:16px;}
+  .si-body{padding:0 18px 24px;}
+  .si-head{flex-direction:column;gap:4px;}
+  .pricing-cta{flex-direction:column;align-items:flex-start;gap:20px;padding:28px 24px;}
+  .pricing-cta-btn{width:100%;justify-content:center;}
+}
+
+/* ═══ SKILLS ═══ */
+.skills-inner{max-width:1280px;margin:0 auto;}
+.skills-lead{
+  font-family:var(--serif);
+  font-size:clamp(1.2rem,2.2vw,1.7rem);
+  font-weight:300;
+  line-height:1.5;
+  color:var(--ink);
+  max-width:800px;
+  margin-bottom:48px;
+}
+.skills-lead strong{font-weight:500;}
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:1px;
+  background:var(--border-strong);
+  border:1px solid var(--border-strong);
+}
+.skill-group{
+  background:var(--paper);
+  padding:28px 26px;
+  transition:background 0.2s;
+}
+.skill-group:hover{background:var(--paper-2);}
+.skill-group h4{
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:16px;
+}
+.skill-group ul{
+  list-style:none;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.skill-group li{
+  font-size:14px;
+  color:var(--text-soft);
+  line-height:1.6;
+  padding-left:14px;
+  position:relative;
+}
+.skill-group li::before{
+  content:'·';
+  position:absolute;
+  left:0;
+  color:var(--accent);
+  font-weight:700;
+}
+@media(max-width:1024px){
+  .skills-grid{grid-template-columns:1fr;}
+}
+@media(max-width:768px){
+  .skills-lead{margin-bottom:32px;}
+  .skill-group{padding:22px 20px;}
+}
 </style>
 
 <script>
@@ -1589,13 +2262,24 @@ Scroll to read ↓`,
       daemon: 'watching'
     },
     'skills': {
-      text: `<span class="t-accent">/etc/stack.json</span>
-languages    · python 3.12, js es2024, sql
-frameworks   · fastapi 0.115, sqlalchemy 2.0
+      text: `<span class="t-accent">Opening /skills…</span>
+languages    · python 3.12, js es2024, java, sql
+frameworks   · fastapi 0.115, node.js, vue.js, sqlalchemy 2.0
+styling      · tailwind css
 data         · postgresql 16, redis 7
 deploy       · docker 24, render
-integrations · m-pesa daraja, stripe v2`,
+integrations · m-pesa daraja, stripe v2
+
+Scroll to view ↓`,
+      reveal: 'skills',
       daemon: 'watching'
+    },
+    'services': {
+      text: `<span class="t-accent">Opening /services…</span>
+What I build · starting prices · how it works
+Scroll to view ↓`,
+      reveal: 'services',
+      daemon: 'running'
     },
     'contact': {
       text: `<span class="t-accent">Establishing connection…</span>
