@@ -540,6 +540,12 @@ body.hovering .cursor-ring{
     <p class="hero-lead">
       Full-stack engineer building multi-tenant platforms for African businesses. <strong>FastAPI, PostgreSQL, and a decade of refusing to over-engineer.</strong> The kind of systems that handle real money and never wake you up at 3am.
     </p>
+    <p class="hero-currently">
+      <span class="hc-label">currently</span>
+      building: WhatsApp-first booking for a salon in Kilimani ·
+      reading: <em>The Mom Test</em> (again) ·
+      annoyed by: M-Pesa callback retries that duplicate payments.
+    </p>
   </div>
 
   <div class="hero-bottom">
@@ -1156,7 +1162,7 @@ body.hovering .cursor-ring{
     </div>
 
 <p class="about-lead">
-      I started building systems because I kept seeing <em>small businesses</em> lose money to software that didn't fit them. <strong>Three thousand transactions a month, and the ERP assumes you have a finance team.</strong> So I built the tools that assume you don't.
+      I started building systems after watching a wholesale shop in our village — Kisau — lose a full day of sales when the internet went down. Their POS was cloud-only, so the till just stopped. That's the problem I keep coming back to: <em>software written for a company that isn't here.</em> Small shops, clinics, SACCOs — the tools they get assume a finance team, a stable connection, and an IT guy on call. <strong>So I build the version that assumes none of that.</strong>
     </p>
 
     <div class="about-grid">
@@ -2141,6 +2147,25 @@ body.hovering .cursor-ring{
   .skills-lead{margin-bottom:32px;}
   .skill-group{padding:22px 20px;}
 }
+
+.hero-currently{
+  font-family:var(--mono);
+  font-size:12px;
+  line-height:1.8;
+  color:var(--muted);
+  max-width:640px;
+  margin-top:20px;
+  padding-left:16px;
+  border-left:2px solid var(--accent);
+}
+.hc-label{
+  color:var(--accent);
+  text-transform:uppercase;
+  letter-spacing:1.5px;
+  font-size:10px;
+  margin-right:8px;
+}
+.hero-currently em{font-style:italic;color:var(--text-soft);}
 </style>
 
 <script>
